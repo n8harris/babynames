@@ -1,0 +1,5 @@
+a {
+  color: inherit; /* Use color from the theme */
+  text-decoration: none; /* Remove underline */
+  pointer-events: none;
+}
